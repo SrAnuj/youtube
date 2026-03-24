@@ -1,0 +1,368 @@
+https://www.youtube.com/watch?v=jB_JBLbOpMg&t=118s
+https://www.youtube.com/watch?v=t0syDUSbdfE&t=5226s
+https://www.youtube.com/watch?v=pYW3O0AxpI8
+https://www.youtube.com/watch?v=kfcnYB0sQbM
+https://www.youtube.com/watch?v=bR4b_Io8shE&t=1s
+https://www.youtube.com/watch?v=RwSAODlohSY
+https://www.youtube.com/watch?v=OK_JCtrrv-c
+https://www.youtube.com/watch?v=TGBn_OueEB8
+https://www.youtube.com/watch?v=iNua1Je4H2U&t=4991s
+https://www.youtube.com/watch?v=jwCmIBJ8Jtc&t=118s
+https://www.youtube.com/watch?v=4XS03yrlU9o&t=8s
+https://www.youtube.com/watch?v=wfWxdh-_k_4
+https://www.youtube.com/watch?v=qZpMX8Re_2Q
+https://www.youtube.com/watch?v=X6Qq_-ix9Ug&list=PLWCLxMult9xe9juvg6ADG6UPz74GWuDny&index=6
+https://www.youtube.com/watch?v=CGLdH5ORX-Y
+https://www.youtube.com/watch?v=LzMnsfqjzkA&t=359s
+https://www.youtube.com/watch?v=3qBXWUpoPHo
+https://www.youtube.com/watch?v=W3G4DuchKFY
+https://www.youtube.com/watch?v=MVkny_XLK_U
+https://www.youtube.com/watch?v=8pn9KEuXG28
+https://www.youtube.com/watch?v=LzMnsfqjzkA&t=361s
+
+-- laravel new projectname
+-- composer require laravel/ui
+-- php artisan ui bootstrap --auth
+-- npm install
+-- npm run dev
+-- npm install --save-dev vite laravel-vite-plugin
+-- npm run build
+-- php artisan serve
+
+Top PhotoShop Youtube Tutorial
+============================
+Piximperfect = KING MAKER
+GFXMentor = FOUNDATION
+PHLEARN = POLISH
+
+https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQfCMsvDXzbDKsjptzDXqXvgchR
+
+=======Shopify=====
+https://www.youtube.com/watch?v=_iZp66ycgfE&t=18610s
+https://www.youtube.com/watch?v=OyKPjmEAE8E&t=27s
+=============
+=====Mastering Java Development: Spring Boot, Microservices, Spring AI & Docker====
+
+https://www.youtube.com/watch?v=q6z_UCBM5Ek
+
+
+https://www.youtube.com/watch?v=v3iUx2SNspY
+https://www.youtube.com/watch?v=qvQie2QP5Vg
+https://www.youtube.com/watch?v=4AUHMvbG3Ys == Prompt
+https://www.youtube.com/watch?v=F2aJfxROY9Y
+https://www.youtube.com/watch?v=9VAYiRUY5s0
+https://www.youtube.com/watch?v=RBNtpgYJ7tE
+https://www.youtube.com/watch?v=q3HE1dFiJBI
+https://www.youtube.com/watch?v=jB_JBLbOpMg&t=590s
+https://www.youtube.com/watch?v=bWACo_pvKxg
+https://www.youtube.com/watch?v=Aq7R5NHBb1g
+https://www.youtube.com/watch?v=sscX432bMZo&t=1088s
+https://www.youtube.com/watch?v=AN9gVROEgzU
+https://www.youtube.com/watch?v=sscX432bMZo&t=1456s
+https://www.youtube.com/watch?v=p9QVrZsdcYQ
+https://www.youtube.com/watch?v=XFVm4LdkbSY
+https://www.youtube.com/watch?v=M9O5AjEFzKw&t=303s
+https://www.youtube.com/watch?v=MVkny_XLK_U
+https://www.youtube.com/watch?v=jwCmIBJ8Jtc&t=134s
+https://www.youtube.com/watch?v=M3VzG_57QoY
+https://www.youtube.com/watch?v=mEsleV16qdo
+https://www.youtube.com/watch?v=LvC68w9JS4Y
+https://www.youtube.com/watch?v=gDZ6czwuQ18
+https://www.youtube.com/watch?v=SYHihBqrDLo
+
+https://www.youtube.com/watch?v=c3Cn4xYfxJY = AWS Solutions Architect Associate Certification
+
+https://www.youtube.com/watch?v=SYHihBqrDLo&t=78004s = JavaScript MASTERCLASS in 1 Video
+
+freelancing tip
+======================
+https://www.youtube.com/watch?v=y9NnNswHmts
+https://www.youtube.com/watch?v=IvlaCyFmJWk
+https://www.youtube.com/watch?v=drifssJkmZ0
+https://www.youtube.com/watch?v=M1pMfw2MZIw
+https://www.youtube.com/watch?v=F0yyh0vfGyI
+
+=======
+AI Project 
+=================
+https://www.youtube.com/watch?v=yXpdhWRKWyI = chatbot builder with Next JS | ScaleKit | ZenRows
+https://www.youtube.com/watch?v=9VAYiRUY5s0&t=182s = MERN Stack Realtime Chat App - Socket.io, Gemini AI, React.js & Group Chat | Full Course
+https://www.youtube.com/watch?v=BamV5jDeJeU&t=165s = Build a Full Stack AI Video Educational Course Generator App using NextJs 16 & Typescript (SaaS App)
+https://www.youtube.com/watch?v=Big_aFLmekI =Build a Course & LMS Platform: Next 13, React, Stripe, Mux, Prisma, Tailwind, MySQL | Udemy Clone
+https://www.youtube.com/watch?v=xqoYkX4hfwg = Create an LMS Course Platform with Next.js, Arcjet, Better-Auth, and Stripe (Part 1/2)
+https://www.youtube.com/watch?v=XCLKnEKwRa0 = Create an LMS Course Platform with Next.js, Arcjet, Better-Auth, and Stripe (Part 2/2)
+http://youtube.com/watch?v=p2w96Fq4d1U = Build AI Powered LMS Website with MERN Stack 🎓 | Admin Panel + Google Auth + Razorpay
+
+
+https://www.youtube.com/watch?v=Uj9X7Hbw6dk = Create a B2B AI SaaS with Next.js, React, Arcjet, Kinde, oRPC, Prisma, Tailwind (Part 1/2)
+https://www.youtube.com/watch?v=3R63m4sTpKo
+https://www.youtube.com/watch?v=lVg7kBhz2KE
+https://www.youtube.com/watch?v=3GjE_YAs03s
+https://www.youtube.com/watch?v=CAr02YlEJUc
+
+======
+wordpress
+=============================
+https://www.youtube.com/watch?v=xncbUVRB9Bg&t=247s
+
+====================
+https://www.youtube.com/watch?v=fw5ObX8P6as
+
+==== 17-01-2026
+https://www.youtube.com/watch?v=CG_nc4KfSDw
+https://www.youtube.com/watch?v=ED2H_y6dmC8
+https://www.youtube.com/watch?v=Uj9X7Hbw6dk
+https://www.youtube.com/watch?v=N4sJj-SxX00
+https://www.youtube.com/watch?v=kAiX0itnonM
+https://www.youtube.com/watch?v=BTfcnxXevm0&t=3s
+https://www.youtube.com/watch?v=MZbwu3-uz3Y
+https://www.youtube.com/watch?v=p5U77bZ0CEQ
+https://www.youtube.com/watch?v=KAV8vo7hGAo
+https://www.youtube.com/watch?v=DSU9DlcDu90
+https://www.youtube.com/watch?v=RBNtpgYJ7tE
+https://www.youtube.com/watch?v=c35GsoIEZjk
+https://www.youtube.com/watch?v=TZ43SRdTMs0
+
+
+
+php artisan migrate:refresh --path=/database/migrations/2026_03_10_173107_create_promo_codes_table.php
+
+
+===================
+react js roadmap
+==========================
+
+🎯 Start here — build your foundation
+React by Prashant Jain
+Link: https://lnkd.in/grh2pbtj
+
+🧩 Then understand how React really “thinks”
+React Hooks by Great Stack
+Link: https://lnkd.in/gmgwRn_T
+
+🧭 Manage real-world state like a pro
+Redux Toolkit by Sarthak Sharma
+Link: https://lnkd.in/gdQA4nad
+
+🗣️ Prepare for interviews (the real ones)
+react.js Interview Questions by Akshay Saini
+Link: https://lnkd.in/g_UwhxCk
+
+🏗️ Learn how to structure frontends that scale
+Frontend Systems Design by Chirag Goel
+Link: https://lnkd.in/gBmwmDTS
+
+🔤 Strongly recommended bonus
+TypeScript by Hitesh Choudhary
+Link: https://lnkd.in/g8H2USQF
+
+Here is the break down that I prepared which consists of the essential skill sets every modern web developer should aim to master:
+________________________________________
+
+🔹 Basics:
+● HTML — https://lnkd.in/gFEvCWYs
+● CSS — https://lnkd.in/gewWgYJm
+● JavaScript — https://lnkd.in/gcNQ-nTi
+
+🔹 Frameworks:
+● Bootstrap — https://getbootstrap.com/
+● AngularJS — https://angularjs.org/
+● React.js — https://react.dev/
+● Vue.js — https://vuejs.org/
+
+🔹 Designs:
+● Figma — https://www.figma.com/
+● Photoshop —https://lnkd.in/gn7X2w2s
+● Adobe XD — https://lnkd.in/gPKs7tK6
+
+🔹 Backend:
+● SQL — https://lnkd.in/gAw3mkAG
+● Databases — https://www.mongodb.com/
+● Python — https://lnkd.in/g9CwU5B2
+● Java — https://lnkd.in/gdnjkYpV
+● PHP — https://lnkd.in/gkNUsHKR
+
+🔹 Extras:
+● Git — https://git-scm.com/doc
+● GitHub — https://docs.github.com/
+● Media Query — https://lnkd.in/gb4UdXzh
+● Library & Framework — https://lnkd.in/gw-ad2Qy
+
+
+
+About the Role
+ Join us to build scalable AI & ML solutions using Python, Deep Learning, and Cloud technologies.
+
+Responsibilities
+Develop & deploy ML/DL models (CNNs, Transformers)
+Data preprocessing & feature engineering
+Integrate models via Flask/FastAPI
+Cloud deployment (AWS/Azure/GCP)
+Automate pipelines (MLflow, Airflow)
+Model tuning & evaluation
+
+Skills Required
+ ✅ Python (NumPy, Pandas, TensorFlow/PyTorch)
+ ✅ ML algorithms, CNNs, Transformers
+ ✅ SQL, Flask/FastAPI, Docker
+ ✅ Cloud & MLOps tools (MLflow, Airflow)
+
+Nice to Have
+ ✨ Experience with LLMs, NLP, Computer Vision
+ 
+ ==========
+ MERN Stack Canva Clone : Next.js, React, Fabric.js, Auth V5, Tailwind, Microservices, MongoDB
+ ==============
+ https://www.youtube.com/watch?v=FX1mo3S6dY4&list=PLdzgJLB0u
+ xBCKEDpTY0eL_3-XJbjW3-Gi
+ https://www.youtube.com/watch?v=vjWyqs7eBP4
+ https://www.youtube.com/watch?v=toYhXzgq-YI
+ https://www.youtube.com/watch?v=nARiaoSpwrU&t=7s
+ https://www.youtube.com/watch?v=dqasjfpPJj8
+ =======
+ I Built an AI Interview Agent with MERN 🤖 | Resume Upload + Razorpay + Deploy
+
+ https://www.youtube.com/watch?v=2SyK8CrFXuY
+ 
+ 
+ 
+ Hello, my name is Ram Anuj. I am a Senior PHP Developer with over 7 years of experience building scalable and high-performance web applications.
+
+My core expertise is in PHP and Laravel, where I have designed complete backend architectures, RESTful APIs, and large database systems using MySQL. I have worked on complex systems such as booking platforms, job management systems, and e-commerce applications handling real-time transactions and third-party integrations.
+
+Beyond coding, I focus on system design, performance optimization, security implementation, and clean architecture principles. I have experience with payment gateway integrations, cloud messaging systems, and server management using Apache and Nginx.
+
+I believe in writing maintainable, scalable code that supports long-term business growth. I am comfortable taking ownership of projects, leading backend architecture decisions, and collaborating with cross-functional teams to launch production-ready features.
+
+Currently, I am looking for an opportunity where I can contribute at a higher technical level, solve complex problems, and grow toward technical leadership roles.
+
+
+✅ Agar HR bole: “What exactly was your role in your previous company?”
+
+In my previous role, I was responsible for backend development, API design, database optimization, and integrating third-party services such as payment gateways and email services.
+
+I also handled server deployments, bug fixing, feature enhancements, and collaborated with frontend developers to deliver complete solutions.
+
+
+===================================
+By Technology / Skill Stack
+WordPress / Elementor / WooCommerce – Quick WFH projects, small businesses, website setup
+Laravel / PHP / MySQL – Custom web apps, SaaS, enterprise backend
+MERN Stack (Mongo, Express, React, Node) – Modern web apps, dashboards, APIs
+React Native / Flutter – Mobile apps, cross-platform development
+Fullstack + DevOps – Advanced profile for bigger clients (AWS, CI/CD, scaling apps)
+
+
+By Client Type / Project Type
+Aap profiles split kar sakte hain based on target clients:
+Freelance / Small Business Clients – WordPress, quick websites
+Startup / Tech Clients – Fullstack, React, SaaS apps
+Enterprise / High Budget Clients – Laravel/MERN, API development, mobile apps
+Practical Limit
+Platforms like Upwork, Fiverr allow multiple profiles, lekin:
+Upwork: 1 main profile, aapko skill sets & portfolios clearly divide karne chahiye
+Fiverr: multiple gigs under same account (recommended)
+Tip: Start with 2-3 clear profiles:
+WordPress / WFH quick projects
+Laravel / Fullstack web apps
+React Native / Mobile apps (optional, high-value clients)
+Complete Software Developer Roadmap for Unlimited Earning
+WordPress / Elementor / WooCommerce Profile (WFH, Fast Money)
+Phase 1: Beginner (0-1 month)
+
+WordPress basics: install, dashboard, themes
+Elementor / Gutenberg basics: drag & drop pages
+Simple websites: About, Contact, Blog pages
+Hosting & domain setup (cPanel, FTP, SSL)
+Phase 2: Intermediate (1-3 months)
+Customization of themes & templates
+Plugins: Yoast SEO, contact forms, caching
+WooCommerce store setup
+Basic CSS/JS tweaks
+Phase 3: Advanced (3-6 months)
+Custom theme building
+Page speed optimization
+Security & backups
+Multi-language websites
+Portfolio: 5-10 high-quality websites
+Master Level / King (6+ months)
+Client management + recurring projects
+Advanced WooCommerce customization (subscriptions, payment gateways)
+Niche websites: real estate, restaurant, e-commerce, education
+Offer packages on Fiverr/Upwork: ready-made sites
+SEO + Analytics integration
+
+Laravel / PHP / MySQL Profile (Custom Web Apps)
+Phase 1: Beginner (0-1 month)
+PHP basics (syntax, loops, functions, arrays)
+MySQL basics (queries, joins, CRUD)
+MVC architecture concept
+Phase 2: Intermediate (1-3 months)
+Laravel basics: routing, controllers, views, Blade templates
+Database migrations & Eloquent ORM
+Authentication & authorization
+Basic REST APIs
+Phase 3: Advanced (3-6 months)
+Advanced Laravel: queues, jobs, events
+Middleware, policies, and gates
+API development (REST + JWT)
+Unit testing & debugging
+Deployment: VPS, shared hosting, AWS
+
+Master Level / King (6+ months)
+SaaS / multi-tenant apps
+Payment gateway integration (Stripe, PayPal, Razorpay)
+Caching, Redis, optimization
+Real-time apps (WebSockets / Pusher)
+Build portfolio of 3-5 full web apps
+MERN Stack (MongoDB, Express, React, Node.js)
+Phase 1: Beginner (0-1 month)
+JavaScript basics: ES6+, DOM, events
+Node.js basics & NPM
+MongoDB basics: CRUD, schema design
+Phase 2: Intermediate (1-3 months)
+Express.js: routing, middleware, REST APIs
+React basics: components, props, state
+Connect React frontend with Node/Express backend
+Authentication: JWT, sessions
+Phase 3: Advanced (3-6 months)
+
+Redux / Context API for state management
+Advanced React Hooks
+Fullstack apps with MERN
+File uploads, email integration, notifications
+Master Level / King (6+ months)
+Real-time apps with Socket.io
+Cloud deployment (AWS, Heroku, DigitalOcean)
+Optimizations & security
+Portfolio: full dashboard, SaaS clone, e-commerce app
+High-ticket client projects
+React Native / Mobile Apps
+Phase 1: Beginner (0-1 month)
+React Native basics, components, styles
+Setup Android/iOS simulator
+Simple apps (To-do, calculator)
+Phase 2: Intermediate (1-3 months)
+Navigation (React Navigation)
+API integration with Axios / Fetch
+State management (Context, Redux)
+Forms & validation
+Phase 3: Advanced (3-6 months)
+Push notifications, camera, location, GPS
+Offline data & local storage
+Payment gateway integration
+Master Level / King (6+ months)
+Complex apps (e-commerce, chat, booking apps)
+Deployment to App Store & Play Store
+Continuous updates & client maintenance
+
+Portfolio: 3-5 high-quality apps
+💡 Strategy to Become “King” in All Profiles
+Start WordPress first – fast earning, build client trust
+Simultaneously learn Laravel – mid-term high-paying projects
+Then MERN + React Native – long-term premium clients & apps
+Portfolio for each – at least 5 solid projects
+Profile split – WFH (WordPress), Fullstack (Laravel/MERN/React Native)
+Market everywhere – Upwork, Fiverr, Freelancer, LinkedIn
+
+Learn continuously – SEO, advanced optimization, cloud deployment
